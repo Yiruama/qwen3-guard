@@ -1,0 +1,6 @@
+.ipynb_checkpoints/
+__pycache__/
+guard-output/
+adapter/
+*.zip
+.env

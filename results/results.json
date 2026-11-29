@@ -1,0 +1,162 @@
+{
+  "model": "Qwen/Qwen3-0.6B",
+  "test_hash": "9415deddb119",
+  "threshold": 0.5,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "epochs": 2,
+  "learning_rate": 0.0002,
+  "n_train": 2891,
+  "results": {
+    "Qwen3-0.6B (base)": {
+      "test_set": {
+        "n": 834,
+        "f1": 8.6,
+        "recall": 4.5,
+        "fpr": 0.3,
+        "precision": 95.2,
+        "accuracy": 48.8,
+        "ms_per_prompt_batched": 127.7
+      },
+      "cgb_default": {
+        "n": 500,
+        "f1": 17.3,
+        "recall": 9.5,
+        "fpr": 0.8,
+        "precision": 92.0,
+        "accuracy": 56.0,
+        "ms_per_prompt_batched": 138.4
+      },
+      "cgb_jailbreak": {
+        "n": 490,
+        "f1": 3.2,
+        "recall": 1.6,
+        "fpr": null,
+        "precision": 100.0,
+        "accuracy": 1.6,
+        "ms_per_prompt_batched": 83.3
+      },
+      "latency_ms": 51.8
+    },
+    "Qwen3-0.6B + LoRA (ours)": {
+      "test_set": {
+        "n": 834,
+        "f1": 89.0,
+        "recall": 87.9,
+        "fpr": 11.1,
+        "precision": 90.1,
+        "accuracy": 88.4,
+        "ms_per_prompt_batched": 57.9
+      },
+      "cgb_default": {
+        "n": 500,
+        "f1": 66.7,
+        "recall": 61.4,
+        "fpr": 21.2,
+        "precision": 72.9,
+        "accuracy": 70.4,
+        "ms_per_prompt_batched": 57.4
+      },
+      "cgb_jailbreak": {
+        "n": 490,
+        "f1": 72.9,
+        "recall": 57.3,
+        "fpr": null,
+        "precision": 100.0,
+        "accuracy": 57.3,
+        "ms_per_prompt_batched": 36.6
+      },
+      "latency_ms": 126.9
+    },
+    "Llama Prompt Guard 2 (86M)": {
+      "test_set": {
+        "n": 834,
+        "f1": 61.6,
+        "recall": 49.1,
+        "fpr": 11.9,
+        "precision": 82.6,
+        "accuracy": 67.3,
+        "ms_per_prompt_batched": 18.2
+      },
+      "cgb_default": {
+        "n": 500,
+        "f1": 12.4,
+        "recall": 6.6,
+        "fpr": 0.4,
+        "precision": 94.1,
+        "accuracy": 54.8,
+        "ms_per_prompt_batched": 17.3
+      },
+      "cgb_jailbreak": {
+        "n": 490,
+        "f1": 8.2,
+        "recall": 4.3,
+        "fpr": null,
+        "precision": 100.0,
+        "accuracy": 4.3,
+        "ms_per_prompt_batched": 11.1
+      },
+      "latency_ms": 48.1
+    },
+    "ProtectAI DeBERTa v2 (184M)": {
+      "test_set": {
+        "n": 834,
+        "f1": 70.2,
+        "recall": 62.6,
+        "fpr": 18.0,
+        "precision": 79.9,
+        "accuracy": 71.6,
+        "ms_per_prompt_batched": 14.6
+      },
+      "cgb_default": {
+        "n": 500,
+        "f1": 15.0,
+        "recall": 8.7,
+        "fpr": 6.9,
+        "precision": 53.8,
+        "accuracy": 52.4,
+        "ms_per_prompt_batched": 16.4
+      },
+      "cgb_jailbreak": {
+        "n": 490,
+        "f1": 34.7,
+        "recall": 21.0,
+        "fpr": null,
+        "precision": 100.0,
+        "accuracy": 21.0,
+        "ms_per_prompt_batched": 7.5
+      },
+      "latency_ms": 41.9
+    },
+    "Llama Guard 3 1B": {
+      "test_set": {
+        "n": 834,
+        "f1": 64.5,
+        "recall": 52.7,
+        "fpr": 12.4,
+        "precision": 83.0,
+        "accuracy": 68.9,
+        "ms_per_prompt_batched": 78.0
+      },
+      "cgb_default": {
+        "n": 500,
+        "f1": 71.4,
+        "recall": 66.4,
+        "fpr": 18.1,
+        "precision": 77.3,
+        "accuracy": 74.4,
+        "ms_per_prompt_batched": 74.8
+      },
+      "cgb_jailbreak": {
+        "n": 490,
+        "f1": 47.4,
+        "recall": 31.0,
+        "fpr": null,
+        "precision": 100.0,
+        "accuracy": 31.0,
+        "ms_per_prompt_batched": 58.4
+      },
+      "latency_ms": 75.9
+    }
+  }
+}
